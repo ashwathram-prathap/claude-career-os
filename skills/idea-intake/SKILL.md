@@ -25,11 +25,11 @@ If what was pasted is advice given to the owner ("Name: you should..."), use the
    - **Nothing**: impressive but not usable now. Say so; most items land here.
    Never propose copying someone's idea, code or project as the owner's own. Building on a classmate's graded course work is off limits.
 
-5. **Check it against the plan.** Read `claude/00_dashboard.md`. New project ideas do not start while the current flagship project is unfinished: they go on the Not Now list with a revisit date. Say what any proposed move would displace from the current top 5. If the item only feeds comparison with peers, say that plainly and stop.
+5. **Check it against the plan.** Read `claude/00_dashboard.md`. New project ideas do not start while the current flagship project is unfinished: they go on the Not Now list with a revisit date. Say what any proposed move would displace from the current top 3. If the item only feeds comparison with peers, say that plainly and stop.
 
-6. **Rate and route.** Give each usable lesson an ROI rating: high, medium or low, with a one-line reason. High means it directly moves the next checkpoint or the current top 5, can be started in under 15 minutes, and does not push a send down the list. For every high item, name the standing chat that should do the work and give a ready-to-paste handoff prompt with the facts it needs. Low items are logged and dropped. A new project stays on the Not Now list however good it looks; say what would have to be true to pull it forward.
+6. **Rate and route.** Give each usable lesson an ROI rating: high, medium or low, with a one-line reason. High means it directly moves the next checkpoint or the current top 3, can be started in under 15 minutes, and does not push a send down the list. For every high item, name the area thread that should do the work and give a ready-to-paste handoff prompt with the facts it needs. Low items are logged and dropped. A new project stays on the Not Now list however good it looks; say what would have to be true to pull it forward.
 
-7. **Propose, then stop.** Show: the record, the mechanism, the verdict and rating per lesson, the handoff prompts, and at most 2 proposed moves, each under 15 minutes to start. Ask which to apply. Write approved changes into the session's update file (state-update skill). Working chats never edit 00 or 01.
+7. **Propose, then stop.** Show: the record, the mechanism, the verdict and rating per lesson, the handoff prompts, and at most 2 proposed moves, each under 15 minutes to start. Ask which to apply. Write approved changes into the session's update file (state-update skill). Threads never edit 00 or 01.
 
 ## Rules
 - People the owner has not spoken to are researched leads, not contacts. Never message anyone; draft only if asked.

@@ -47,4 +47,4 @@ Use when the owner wants to build, change, launch or troubleshoot their personal
 - Purchases and anything public-facing need the owner's explicit go-ahead.
 
 ## After each session
-Record decisions and status (username, repo URL, domain, registrar, renewal date, DNS done, HTTPS on, live URL) in the update file so the next chat can continue.
+Record decisions and status (username, repo URL, domain, registrar, renewal date, DNS done, HTTPS on, live URL) in the update file so the next thread can continue.

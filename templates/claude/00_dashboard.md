@@ -7,12 +7,10 @@ Refreshed: {{YYYY-MM-DD HH:MM TZ}} by Daily HQ. Merged {{N}} update files ({{nam
 - Next checkpoint ({{date}}, {{N}} days): {{ON PACE / OFF PACE on X of Y}}.
 - Daily quotas (01 section 2): {{e.g. 1 h practice, 10 fitting applications, 5 messages}}. Last week graded: applications {{PASS/F}}, messages {{PASS/F}}, practice {{PASS/F}}. Last public ship: {{date}}; next due by {{date}}.
 
-## Top 5 (Weekly Review, {{date range}})
+## Top 3 (Weekly Review, {{date range}})
 1. {{Action, starts in under 15 minutes, names a person or file, with date}}
 2. ...
 3. ...
-4. ...
-5. ...
 
 ## Open loops (age on {{date}}, oldest first; standard is 48 h)
 | Loop | Since | Age |
@@ -25,16 +23,17 @@ Closed {{date}}: {{...}}
 - {{Day date}}: {{item}}
 - School: {{from the school calendar, or "nothing due"}}
 
-## Chats and models
-| Chat | Model |
+## Areas and models
+| Area | Model |
 | --- | --- |
-| Daily HQ | {{model}} |
-| Weekly Review | {{model}} |
-| Applications | {{model}} |
-| Outreach and Networking | {{model}} |
-| Resume | {{model}} |
+| Coordinator (logs, merges, Weekly Review) | {{model}} |
+| Applications (and resumes, cover letters) | {{model}} |
+| Outreach | {{model}} |
 | Interview Prep | {{model}} |
-| Quick Log | {{model}} |
+| Competitions | {{model}} |
+| Builds | {{model}} |
+| Website | {{model}} |
+| Startup and research | {{model}} |
 
 Scheduled tasks (read-only): {{list with times}}.
 
@@ -48,6 +47,6 @@ Scheduled tasks (read-only): {{list with times}}.
 | --- | --- |
 | {{item}} | {{date}} |
 
-Killed: {{items, so no chat resurrects them}}.
+Killed: {{items, so no thread resurrects them}}.
 
 Decisions with dates: {{decision (by date)}}.

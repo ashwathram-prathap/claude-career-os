@@ -9,7 +9,7 @@ Use for any change to the owner's resume: edits, new bullets, reordering, tailor
 
 ## Source of truth
 1. The newest resume in the conversation or Project (e.g. `03_resume.md` holding the current LaTeX, or an uploaded `.tex`/PDF).
-2. Never rebuild the resume from memory of earlier chat text.
+2. Never rebuild the resume from memory of earlier conversation text.
 
 ## Standing rules (fill in your own)
 - Exactly one page, letter size, LaTeX ({{TEMPLATE}}, e.g. Jake's resume template).
