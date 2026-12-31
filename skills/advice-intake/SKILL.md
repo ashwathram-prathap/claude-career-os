@@ -16,17 +16,17 @@ The owner pastes advice they received, usually as `Name: what they said`, someti
 3. **Log it.**
    - Prepare a dated entry for that person's section in the mentor notes file: date, channel if known, the advice as points.
    - Add a row to the Sheet's Conversations tab only if a real conversation happened (not for a researched lead). Write new rows only, never overwrite.
-   - The mentor notes file is owned by the Advice Inbox chat, so write it there directly. In any other chat, put the entry in the update file instead.
+   - The mentor notes file is owned by the Outreach area, so write it there directly in that thread. In any other thread, put the entry in the update file instead.
 
 4. **Turn advice into tasks.** One task per actionable point: a verb, a concrete deliverable, a due date. Mark each as "quick" (under 15 minutes) or "project". If a point is not actionable, say so and do not force a task.
 
 5. **Compare with earlier advice.** Read the other mentors' sections, including any "Where the mentors agree and differ" section. For each new point, say whether it agrees with, adds to, or conflicts with earlier advice, and name who said what and when. Do not pick a winner silently. When they conflict, say which you would follow and why, labelled as Claude's read.
 
-6. **Propose plan changes.** List concrete changes to 01 (goals, time split, next actions, Not Now list), each as before and after. Check each against the current top 5 in 00 and say what it would displace. Advice that adds a new project during a locked period goes on the Not Now list with a revisit date.
+6. **Propose plan changes.** List concrete changes to 01 (goals, time split, next actions, Not Now list), each as before and after. Check each against the current top 3 in 00 and say what it would displace. Advice that adds a new project during a locked period goes on the Not Now list with a revisit date.
 
-7. **Rate and route.** Give each task an ROI rating: high, medium or low, with a one-line reason. High means it directly moves the next checkpoint or the current top 5 in 00, can be started in under 15 minutes, and does not push a send down the list. For every high item, name the standing chat that should do the work and give a ready-to-paste handoff prompt for that chat with the facts it needs. Suggest a brand-new chat only when no standing chat fits, and say which model to use. Medium items become dated tasks with no handoff. Low items are logged and dropped. A new project stays on the Not Now list however good it looks; say what would have to be true to pull it forward.
+7. **Rate and route.** Give each task an ROI rating: high, medium or low, with a one-line reason. High means it directly moves the next checkpoint or the current top 3 in 00, can be started in under 15 minutes, and does not push a send down the list. For every high item, name the area thread that should do the work and give a ready-to-paste brief for that thread with the facts it needs. Suggest a new area only when none fits, and say which model to use. Medium items become dated tasks with no handoff. Low items are logged and dropped. A new project stays on the Not Now list however good it looks; say what would have to be true to pull it forward.
 
-8. **Stop and ask.** Show: the log entry, the tasks with their ratings, the agreements and conflicts, the proposed changes, and the handoff prompts. Ask which changes to apply. Apply only the approved ones, by writing them into the session's update file (state-update skill). Working chats never edit 00 or 01.
+8. **Stop and ask.** Show: the log entry, the tasks with their ratings, the agreements and conflicts, the proposed changes, and the handoff prompts. Ask which changes to apply. Apply only the approved ones, by writing them into the session's update file (state-update skill). Threads never edit 00 or 01.
 
 ## Rules
 - Never invent what someone said, their title, employer or background. Check public facts about a person on an official source before recording them, and say when you checked.
