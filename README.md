@@ -10,7 +10,7 @@ A job search is dozens of open loops at once: applications, recruiter threads, r
 
 1. **One source of truth.** Every thread reads the same two files instead of re-asking for background.
 2. **Evidence over vibes.** A status only moves up the ladder (researched, drafted, sent, replied, applied) with a receipt: a confirmation email, a sent-folder entry, or the owner's explicit statement.
-3. **Nothing goes out without a human.** Claude drafts; the owner sends, submits, posts and accepts. Every scheduled task is read-only toward the outside world.
+3. **Nothing goes out without a human.** Claude drafts; the owner sends, submits, posts and accepts. No scheduled task sends, submits or posts anything; some write drafts or update your own trackers.
 
 ## How it works
 

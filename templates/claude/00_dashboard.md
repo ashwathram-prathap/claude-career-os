@@ -35,7 +35,7 @@ Closed {{date}}: {{...}}
 | Website | {{model}} |
 | Startup and research | {{model}} |
 
-Scheduled tasks (read-only): {{list with times}}.
+Scheduled tasks (none of them send anything): {{list with times}}.
 
 ## Live trackers
 - Application board: {{link}}
